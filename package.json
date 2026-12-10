@@ -1,0 +1,9 @@
+{
+  "name": "anar-mamedov-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Персональный сайт Анара Мамедова — ИИ-инженер",
+  "scripts": {
+    "dev": "node server.js --port 7100"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+kit-tmp/
+shots/
+variants/
+*.log
+/*.png
+photo_options.png

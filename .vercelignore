@@ -1,0 +1,10 @@
+shots/
+variants/
+final_*.png
+final_check_*.png
+v3_*.png
+v*_*.png
+debug_*.png
+prod_*.png
+cutout_check*.png
+photo_options.png
