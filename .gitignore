@@ -6,3 +6,4 @@ variants/
 *.log
 /*.png
 photo_options.png
+.tools/
