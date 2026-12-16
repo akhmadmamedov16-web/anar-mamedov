@@ -6,11 +6,9 @@
   <title>madeby.mamedov — сайты, боты и автоматизация для бизнеса</title>
   <meta name="description" content="madeby.mamedov — веб-разработчик. Собираю сайты, лендинги, чат-ботов и автоматизацию для бизнеса: быстро, аккуратно, с показом результата пошагово. Бесплатная консультация.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#FBFAF7">
+  <meta name="theme-color" content="#101318">
   <link rel="canonical" href="https://bymade-mamedov.vercel.app/">
   <meta property="og:url" content="https://bymade-mamedov.vercel.app/">
-
-  <!-- Open Graph / соцсети -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="madeby.mamedov — сайты, боты и автоматизация для бизнеса">
   <meta property="og:description" content="Собираю сайты, чат-ботов и автоматизацию под вашу задачу. Быстро и с прозрачным процессом.">
@@ -24,18 +22,13 @@
   <meta name="twitter:title" content="madeby.mamedov — веб-разработчик">
   <meta name="twitter:description" content="Сайты, боты и автоматизация для бизнеса.">
   <meta name="twitter:image" content="https://bymade-mamedov.vercel.app/assets/og-image.jpg">
-
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-
-  <!-- Шрифты -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="preload" as="image" href="assets/anar-photo.webp" imagesrcset="assets/anar-photo-480.webp 480w, assets/anar-photo.webp 1024w" imagesizes="(max-width: 600px) calc(100vw - 40px), (max-width: 900px) 340px, 490px">
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/anar-photo.webp" imagesrcset="assets/anar-photo-480.webp 480w, assets/anar-photo-768.webp 768w, assets/anar-photo.webp 1024w" imagesizes="(max-width: 900px) 78vw, 420px">
   <link rel="stylesheet" href="css/styles.css">
-
-  <!-- Структурированные данные -->
+  <script src="tweak-panel.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,8 +50,6 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Перейти к содержанию</a>
-
-  <!-- SVG-спрайт -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="maxg" x1="0" y1="0" x2="1" y2="1">
@@ -81,17 +72,13 @@
     </defs>
   </svg>
 
-  <!-- ===== ШАПКА ===== -->
   <header class="header" id="top">
     <div class="container header__inner">
-      <a href="#top" class="brand">
-        madeby.mamedov
-        <small>digital solutions</small>
-      </a>
+      <a href="#top" class="brand">madeby.mamedov<small>digital solutions</small></a>
       <nav class="nav" id="nav" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
-        <a href="#work">Примеры</a>
         <a href="#portfolio">Портфолио</a>
+        <a href="#work">Примеры</a>
         <a href="#process">Процесс</a>
         <a href="#faq">Вопросы</a>
         <a href="#contact" class="nav__cta">Обсудить задачу</a>
@@ -103,359 +90,138 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-    <!-- ===== ХИРО ===== -->
     <section class="hero">
-      <div class="container hero__grid">
-        <figure class="hero__photo reveal">
-          <figcaption class="hero__photo-brand">
-            <span>madeby.mamedov</span>
-            <small>digital solutions</small>
-          </figcaption>
-          <img src="assets/anar-photo.webp" srcset="assets/anar-photo-480.webp 480w, assets/anar-photo.webp 1024w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 900px) 340px, 490px" width="1024" height="1024" alt="Портрет специалиста madeby.mamedov" fetchpriority="high">
-        </figure>
-        <div class="hero__content reveal">
-          <h1 class="hero__title">Сайты, боты и автоматизация для вашего дела</h1>
-          <p class="hero__sub">Беру задачу и довожу её до работающего продукта: показываю каждый шаг, держу сроки, остаюсь на связи после запуска.</p>
-          <div class="hero__actions">
-            <a href="#contact" class="btn btn--solid"><span class="btn__label">Обсудить задачу</span></a>
-            <a href="#services" class="btn btn--line"><span class="btn__label">Смотреть услуги</span></a>
-          </div>
-          <ul class="hero__facts">
-            <li>Результат показываю до полной оплаты</li>
-            <li>Сроки измеряю днями, не&nbsp;месяцами</li>
-            <li>Объясняю всё простыми словами</li>
-          </ul>
-        </div>
-      </div>
       <div class="container">
-        <nav class="contents reveal" aria-label="Содержание страницы">
-          <a href="#services"><b>Услуги</b><span>шесть направлений</span></a>
-          <a href="#work"><b>Примеры</b><span>типовые проекты</span></a>
-          <a href="#portfolio"><b>Портфолио</b><span>мои работы</span></a>
-          <a href="#process"><b>Процесс</b><span>четыре шага до результата</span></a>
-          <a href="#faq"><b>Вопросы</b><span>честные ответы заранее</span></a>
-        </nav>
+        <h1 class="hero__title">Сайты, боты и автоматизация для вашего дела</h1>
+        <div class="hero__body">
+          <div class="hero__content">
+            <div>
+              <p class="hero__eyebrow">От идеи до работающего продукта</p>
+              <p class="hero__sub">Беру задачу и довожу её до результата: показываю каждый шаг, держу сроки, остаюсь на связи после запуска.</p>
+            </div>
+            <div class="hero__actions">
+              <a href="#contact" class="btn btn--solid"><span class="btn__label">Обсудить задачу</span></a>
+              <a href="#portfolio" class="btn btn--line"><span class="btn__label">Смотреть работы</span></a>
+            </div>
+          </div>
+          <figure class="hero__photo">
+            <span class="hero__monogram" aria-hidden="true">m.</span>
+            <img src="assets/anar-photo.webp" srcset="assets/anar-photo-480.webp 480w, assets/anar-photo-768.webp 768w, assets/anar-photo.webp 1024w" sizes="(max-width: 900px) 78vw, 420px" width="1024" height="1024" alt="Портрет специалиста madeby.mamedov" fetchpriority="high">
+            <figcaption class="hero__photo-caption"><b>Лично веду каждый проект</b><span>madeby.mamedov / digital solutions</span></figcaption>
+          </figure>
+        </div>
+        <ul class="hero__facts">
+          <li><b>Консультация бесплатно</b><span>Сначала разбираем задачу и подходящее решение.</span></li>
+          <li><b>Результат до полной оплаты</b><span>Промежуточный результат виден в процессе.</span></li>
+          <li><b>Поддержка после запуска</b><span>Не исчезаю после сдачи проекта.</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ===== УСЛУГИ ===== -->
     <section class="section" id="services">
       <div class="container">
-        <p class="section__label">Услуги</p>
-        <h2 class="section__title">Что я могу сделать для вашего бизнеса</h2>
-        <p class="section__sub">Выберите направление или просто опишите задачу своими словами: я подскажу, как её лучше решить.</p>
-
-        <ol class="services">
-          <li class="service reveal">
-            <span class="service__num">01</span>
-            <div class="service__body">
-              <h3>Сайты и лендинги</h3>
-              <p>Продающие страницы под вашу услугу, портфолио, каталог. Адаптив под телефон и ПК, формы заявок, подключение аналитики.</p>
-              <ul>
-                <li>Лендинг под рекламу или конкретную услугу</li>
-                <li>Сайт-визитка и многостраничные сайты</li>
-                <li>Обновление и доработка существующего сайта</li>
-              </ul>
-            </div>
-          </li>
-          <li class="service reveal">
-            <span class="service__num">02</span>
-            <div class="service__body">
-              <h3>Боты и онлайн-консультанты</h3>
-              <p>Чат-бот в Telegram или MAX, консультант на сайте: отвечает клиентам, собирает заявки и консультирует круглосуточно, без выходных.</p>
-              <ul>
-                <li>Бот-консультант, обученный на ваших материалах</li>
-                <li>Сбор заявок и запись клиентов автоматически</li>
-                <li>Ответы на частые вопросы без вашего участия</li>
-              </ul>
-            </div>
-          </li>
-          <li class="service reveal">
-            <span class="service__num">03</span>
-            <div class="service__body">
-              <h3>Автоматизация рутины</h3>
-              <p>Убираю ручную работу: парсинг данных, отчёты, связки между таблицами и сервисами, рассылки. Настраиваю один раз, дальше всё работает само.</p>
-              <ul>
-                <li>Парсинг цен, товаров, контактов с сайтов</li>
-                <li>Автоматические отчёты из ваших таблиц</li>
-                <li>Связка сервисов: заявка → таблица → мессенджер</li>
-              </ul>
-            </div>
-          </li>
-          <li class="service reveal">
-            <span class="service__num">04</span>
-            <div class="service__body">
-              <h3>Презентации и документы</h3>
-              <p>Презентации для инвесторов и клиентов, коммерческие предложения, документы: аккуратно, современно и быстро.</p>
-              <ul>
-                <li>Презентации: от структуры до финальных слайдов</li>
-                <li>Коммерческие предложения и одностраничники</li>
-                <li>Оформление и приведение в порядок документов</li>
-              </ul>
-            </div>
-          </li>
-          <li class="service reveal">
-            <span class="service__num">05</span>
-            <div class="service__body">
-              <h3>Тексты и контент</h3>
-              <p>Посты для соцсетей, описания товаров, статьи и сценарии. Читаются естественно, как написал живой человек.</p>
-              <ul>
-                <li>Контент-план и тексты для соцсетей</li>
-                <li>Описания товаров и услуг</li>
-                <li>Статьи, рассылки, сценарии видео</li>
-              </ul>
-            </div>
-          </li>
-          <li class="service reveal">
-            <span class="service__num">06</span>
-            <div class="service__body">
-              <h3>Поддержка и развитие</h3>
-              <p>Не исчезаю после сдачи проекта: доработки, обновления и развитие сайта или бота по мере роста вашего бизнеса.</p>
-              <ul>
-                <li>Доработки и обновления по запросу</li>
-                <li>Новые разделы, функции, интеграции</li>
-                <li>Советы по развитию проекта</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-
-        <div class="note reveal">
-          <p>Стоимость называю после короткого обсуждения задачи: до начала работы и без изменений в процессе.</p>
-          <p class="note__hl">Консультация и оценка бесплатно</p>
+        <div class="section__head reveal">
+          <div><p class="section__label">Услуги</p><h2 class="section__title">Что можно поручить</h2></div>
+          <p class="section__sub">Один специалист для сайта, бота и связанных задач. Если нужного пункта нет в списке, опишите задачу своими словами.</p>
         </div>
+        <ol class="services">
+          <li class="service reveal"><p class="service__tag">Веб-разработка</p><h3>Сайты и лендинги</h3><p>Страницы под вашу услугу, портфолио или каталог. Адаптив под телефон и ПК, формы заявок, подключение аналитики.</p></li>
+          <li class="service reveal"><p class="service__tag">Мессенджеры</p><h3>Боты и онлайн-консультанты</h3><p>Чат-бот в Telegram или MAX: отвечает клиентам, собирает заявки и помогает с записью.</p></li>
+          <li class="service reveal"><p class="service__tag">Процессы</p><h3>Автоматизация рутины</h3><p>Сбор данных, автоматические отчёты и связки между таблицами, сайтами и мессенджерами.</p></li>
+          <li class="service reveal"><p class="service__tag">Материалы</p><h3>Презентации и документы</h3><p>Структура и оформление презентаций, коммерческих предложений и рабочих документов.</p></li>
+          <li class="service reveal"><p class="service__tag">Коммуникация</p><h3>Тексты и контент</h3><p>Описания услуг, статьи, посты и сценарии на языке вашего бизнеса, без канцелярских шаблонов.</p></li>
+          <li class="service reveal"><p class="service__tag">После запуска</p><h3>Поддержка и развитие</h3><p>Доработки, обновления, новые разделы и функции по мере развития вашего проекта.</p></li>
+        </ol>
+        <div class="service-note reveal"><b>Консультация и оценка бесплатно</b><p>Стоимость называю после короткого обсуждения задачи, до начала работы.</p></div>
       </div>
     </section>
 
-    <!-- ===== ПРИМЕРЫ ===== -->
+    <section class="section section--light" id="portfolio">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="section__label">Портфолио</p><h2 class="section__title">Работа говорит лучше описания</h2></div>
+          <p class="section__sub">Откройте реальный сайт и посмотрите, как он устроен на разных устройствах.</p>
+        </div>
+        <article class="project reveal">
+          <a class="project__screen" href="https://finval-teriberka.vercel.app/" target="_blank" rel="noopener">
+            <img src="assets/project-finval.webp" srcset="assets/project-finval-720.webp 720w, assets/project-finval.webp 1440w" sizes="(max-width: 900px) calc(100vw - 52px), 880px" width="1440" height="900" alt="Сайт глэмпинга «Финвал» в Териберке" loading="lazy" decoding="async">
+          </a>
+          <div class="project__info"><h3>Глэмпинг «Финвал»</h3><p>Сайт для глэмпинга в Териберке: атмосфера места, домики, галерея и удобная связь с гостями.</p><a class="work__link" href="https://finval-teriberka.vercel.app/" target="_blank" rel="noopener">Открыть сайт</a></div>
+        </article>
+        <p class="portfolio-more reveal">Новые работы появляются здесь.</p>
+      </div>
+    </section>
+
     <section class="section" id="work">
       <div class="container">
-        <p class="section__label">Примеры задач</p>
-        <h2 class="section__title">Типовые проекты, которые собираю</h2>
-        <p class="section__sub">Так выглядят задачи, которые я решаю чаще всего. Ваш проект будет собран под ваш бизнес и ваши материалы.</p>
-
+        <div class="section__head reveal">
+          <div><p class="section__label">Типовые задачи</p><h2 class="section__title">Решения под разные сценарии</h2></div>
+          <p class="section__sub">Это примеры задач, а не выдуманные клиентские проекты. Ваше решение собирается под реальные материалы и процессы.</p>
+        </div>
         <div class="works">
-          <article class="work reveal">
-            <p class="work__tag">Бот</p>
-            <h3>Бот-консультант для барбершопа</h3>
-            <p class="work__text">Отвечает клиентам в мессенджере ночью: рассказывает об услугах, ценах, записывает на время. Пока хозяин спит, клиенты приходят.</p>
-            <a class="work__link" href="#contact">Хочу так же</a>
-          </article>
-          <article class="work reveal">
-            <p class="work__tag">Сайт</p>
-            <h3>Лендинг для мастера ремонта</h3>
-            <p class="work__text">Одна страница: услуги, примеры работ, отзывы, кнопка «написать в мессенджер». Собирает заявки из рекламы и сарафана.</p>
-            <a class="work__link" href="#contact">Хочу так же</a>
-          </article>
-          <article class="work reveal">
-            <p class="work__tag">Автоматизация</p>
-            <h3>Мониторинг цен конкурентов</h3>
-            <p class="work__text">Парсер раз в день собирает цены конкурентов в таблицу. Владелец открывает файл и всегда знает рынок, без ручной проверки.</p>
-            <a class="work__link" href="#contact">Хочу так же</a>
-          </article>
-          <article class="work reveal">
-            <p class="work__tag">Контент</p>
-            <h3>Контент для сети кофеен</h3>
-            <p class="work__text">Посты и сторис на месяц вперёд: меню, акции, атмосфера. Владелец перестал ломать голову «что опубликовать сегодня».</p>
-            <a class="work__link" href="#contact">Хочу так же</a>
-          </article>
+          <article class="work reveal"><p class="work__tag">Бот</p><h3>Бот-консультант для барбершопа</h3><p class="work__text">Рассказывает об услугах и ценах, отвечает на частые вопросы и помогает записаться.</p><a class="work__link" href="#contact">Обсудить похожую задачу</a></article>
+          <article class="work reveal"><p class="work__tag">Сайт</p><h3>Лендинг для мастера ремонта</h3><p class="work__text">Услуги, примеры работ и кнопка связи на одной понятной странице.</p><a class="work__link" href="#contact">Обсудить похожую задачу</a></article>
+          <article class="work reveal"><p class="work__tag">Данные</p><h3>Мониторинг цен конкурентов</h3><p class="work__text">Собирает цены в таблицу, чтобы не проверять сайты вручную каждый день.</p><a class="work__link" href="#contact">Обсудить похожую задачу</a></article>
+          <article class="work reveal"><p class="work__tag">Контент</p><h3>Контент для сети кофеен</h3><p class="work__text">Посты и тексты по единому плану: меню, акции и атмосфера.</p><a class="work__link" href="#contact">Обсудить похожую задачу</a></article>
         </div>
       </div>
     </section>
 
-    <!-- ===== ПОРТФОЛИО ===== -->
-    <section class="section" id="portfolio">
+    <section class="section section--surface" id="process">
       <div class="container">
-        <p class="section__label">Портфолио</p>
-        <h2 class="section__title">Мои работы</h2>
-        <div class="projects">
-          <article class="project reveal">
-            <a href="https://finval-teriberka.vercel.app/" target="_blank" rel="noopener">
-              <img src="assets/project-finval.webp" width="1440" height="900" alt="Сайт глэмпинга «Финвал» в Териберке" loading="lazy" decoding="async">
-            </a>
-            <h3>Сайт глэмпинга «Финвал»</h3>
-            <a class="work__link" href="https://finval-teriberka.vercel.app/" target="_blank" rel="noopener">Открыть сайт</a>
-          </article>
+        <div class="section__head reveal">
+          <div><p class="section__label">Процесс</p><h2 class="section__title">Четыре понятных шага</h2></div>
+          <p class="section__sub">До начала работы вы знаете стоимость и срок. Промежуточный результат виден до полной оплаты.</p>
         </div>
-        <p class="portfolio-more reveal">Новые работы появляются здесь.</p>
-
-        <!--
-          КАК ДОБАВИТЬ ЕЩЁ ПРОЕКТ:
-          1. Положите картинку проекта в папку assets/ (например, assets/project-2.webp).
-          2. Скопируйте карточку выше и замените картинку, название, описание и ссылку.
-        -->
-      </div>
-    </section>
-
-    <!-- ===== ПРОЦЕСС ===== -->
-    <section class="section" id="process">
-      <div class="container">
-        <p class="section__label">Процесс</p>
-        <h2 class="section__title">Четыре шага до результата</h2>
-        <p class="section__sub">Никакого «подождите месяц». Вы видите, что происходит на каждом этапе.</p>
-
         <ol class="steps">
-          <li class="step reveal">
-            <span class="step__num">1</span>
-            <h3>Обсуждаем задачу</h3>
-            <p>Вы описываете, что нужно, своими словами. Я задаю уточняющие вопросы и предлагаю решение.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">2</span>
-            <h3>Называю цену и срок</h3>
-            <p>После обсуждения вы получаете точную стоимость и сроки. Они не меняются в процессе.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">3</span>
-            <h3>Делаю и показываю</h3>
-            <p>Работаю быстро, показываю промежуточный результат. Вносим правки, пока не станет «то, что надо».</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">4</span>
-            <h3>Запуск и поддержка</h3>
-            <p>Запускаем, я показываю, как всем управлять, и остаюсь на связи после сдачи.</p>
-          </li>
+          <li class="step reveal"><span class="step__num">01</span><h3>Обсуждаем</h3><p>Определяем задачу и подходящее решение.</p></li>
+          <li class="step reveal"><span class="step__num">02</span><h3>Фиксируем</h3><p>Называю точную стоимость и срок.</p></li>
+          <li class="step reveal"><span class="step__num">03</span><h3>Показываю</h3><p>Демонстрирую результат и вношу правки.</p></li>
+          <li class="step reveal"><span class="step__num">04</span><h3>Запускаем</h3><p>Передаю управление и остаюсь на связи.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ===== ПОЧЕМУ Я ===== -->
-    <section class="section" id="why">
-      <div class="container">
-        <p class="section__label">Почему я</p>
-        <h2 class="section__title">Честные причины выбрать меня</h2>
-
-        <div class="why">
-          <div class="why__item reveal">
-            <h3>Скорость</h3>
-            <p>Студии пишут сметы и согласования неделями. Я работаю без бюрократии и показываю результат через дни.</p>
-          </div>
-          <div class="why__item reveal">
-            <h3>Прозрачность</h3>
-            <p>Показываю процесс пошагово: что делаю сейчас, что будет дальше. Никакого чёрного ящика.</p>
-          </div>
-          <div class="why__item reveal">
-            <h3>Разумная цена</h3>
-            <p>Нет офиса, менеджеров и лишних звеньев. Вы платите за результат, а не за содержание студии.</p>
-          </div>
-          <div class="why__item reveal">
-            <h3>Современный подход</h3>
-            <p>Слежу за новыми технологиями и беру лучшее раньше других, чтобы ваш проект не устарел через год.</p>
-          </div>
-          <div class="why__item reveal">
-            <h3>Честность</h3>
-            <p>Берусь только за то, что реально смогу сделать хорошо. Если задача не моя, скажу прямо и подскажу, к кому обратиться.</p>
-          </div>
-          <div class="why__item reveal">
-            <h3>На связи</h3>
-            <p>Отвечаю быстро и остаюсь на связи после сдачи проекта. Разовый заказчик не мой формат: мне важно, чтобы всё работало.</p>
-          </div>
+        <div class="principles reveal">
+          <div><h3>Без лишних звеньев</h3><p>Вы общаетесь напрямую со специалистом, который делает проект.</p></div>
+          <div><h3>Честно о задаче</h3><p>Если задача не моя, скажу прямо и подскажу, к кому обратиться.</p></div>
+          <div><h3>На связи после сдачи</h3><p>Можно обратиться за доработкой и развитием продукта.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== ВОПРОСЫ ===== -->
     <section class="section" id="faq">
-      <div class="container container--narrow">
-        <p class="section__label">Вопросы</p>
-        <h2 class="section__title">Отвечаю заранее</h2>
-
+      <div class="container">
+        <div class="section__head reveal"><div><p class="section__label">Вопросы</p><h2 class="section__title">Отвечаю заранее</h2></div><p class="section__sub">Стоимость, сроки, оплата и начало работы без мелкого шрифта.</p></div>
         <div class="faq">
-          <details class="faq__item" open>
-            <summary><span>Сколько стоит работа?</span></summary>
-            <div class="faq__answer"><p>Цена зависит от задачи. После короткого обсуждения я называю точную стоимость до начала работы, и она не меняется. Оценка и консультация бесплатны.</p></div>
-          </details>
-          <details class="faq__item">
-            <summary><span>Какие сроки?</span></summary>
-            <div class="faq__answer"><p>Обычно дни, не месяцы. На лендинг нужна примерно неделя, на бота несколько дней, на автоматизацию от пары дней. Точный срок называю вместе с ценой.</p></div>
-          </details>
-          <details class="faq__item">
-            <summary><span>Что нужно от меня для старта?</span></summary>
-            <div class="faq__answer"><p>Описание задачи своими словами и материалы, если есть: тексты, фото, прайс. Если материалов нет, помогу подготовить.</p></div>
-          </details>
-          <details class="faq__item">
-            <summary><span>Можно доработать существующий сайт?</span></summary>
-            <div class="faq__answer"><p>Да. Сначала посмотрю, что есть, и честно скажу: выгоднее доработать или собрать заново.</p></div>
-          </details>
-          <details class="faq__item">
-            <summary><span>Что если результат не устроит?</span></summary>
-            <div class="faq__answer"><p>Работаю по шагам: показываю промежуточный результат и вношу правки. Вы видите результат до полной оплаты; обычно небольшая часть оплачивается вперёд, остальное — после приёмки.</p></div>
-          </details>
-          <details class="faq__item">
-            <summary><span>Как проходит оплата?</span></summary>
-            <div class="faq__answer"><p>Любой удобный способ: перевод или карта. Обычно небольшая часть оплачивается вперёд, остальное — после приёмки. Промежуточный результат вы видите до полной оплаты.</p></div>
-          </details>
+          <details class="faq__item" open><summary><span>Сколько стоит работа?</span></summary><div class="faq__answer"><p>Цена зависит от задачи. После короткого обсуждения я называю точную стоимость до начала работы, и она не меняется. Оценка и консультация бесплатны.</p></div></details>
+          <details class="faq__item"><summary><span>Какие сроки?</span></summary><div class="faq__answer"><p>Обычно дни, не месяцы. На лендинг нужна примерно неделя, на бота несколько дней, на автоматизацию от пары дней. Точный срок называю вместе с ценой.</p></div></details>
+          <details class="faq__item"><summary><span>Что нужно от меня для старта?</span></summary><div class="faq__answer"><p>Описание задачи своими словами и материалы, если есть: тексты, фото, прайс. Если материалов нет, помогу подготовить.</p></div></details>
+          <details class="faq__item"><summary><span>Можно доработать существующий сайт?</span></summary><div class="faq__answer"><p>Да. Сначала посмотрю, что есть, и честно скажу: выгоднее доработать или собрать заново.</p></div></details>
+          <details class="faq__item"><summary><span>Что если результат не устроит?</span></summary><div class="faq__answer"><p>Работаю по шагам: показываю промежуточный результат и вношу правки. Вы видите результат до полной оплаты; обычно небольшая часть оплачивается вперёд, остальное после приёмки.</p></div></details>
+          <details class="faq__item"><summary><span>Как проходит оплата?</span></summary><div class="faq__answer"><p>Любой удобный способ: перевод или карта. Обычно небольшая часть оплачивается вперёд, остальное после приёмки. Промежуточный результат вы видите до полной оплаты.</p></div></details>
         </div>
       </div>
     </section>
 
-    <!-- ===== КОНТАКТ ===== -->
     <section class="section section--contact" id="contact" aria-labelledby="contact-title">
-      <svg class="contact__ornament" width="520" height="520" viewBox="0 0 520 520" fill="none" aria-hidden="true">
-        <circle cx="260" cy="260" r="250" stroke="currentColor" stroke-width="1.5"/>
-        <circle cx="260" cy="260" r="190" stroke="currentColor" stroke-width="1"/>
-        <circle cx="260" cy="260" r="130" stroke="currentColor" stroke-width="1"/>
-        <path d="M260 10v100M260 410v100M10 260h100M410 260h100" stroke="currentColor" stroke-width="1"/>
-        <rect x="230" y="230" width="60" height="60" stroke="currentColor" stroke-width="1.5"/>
-        <rect x="155" y="155" width="30" height="30" fill="currentColor" opacity=".35"/>
-        <rect x="335" y="335" width="30" height="30" fill="currentColor" opacity=".35"/>
-      </svg>
       <div class="container contact__grid">
         <div class="contact__info reveal">
-          <h2 class="section__title" id="contact-title">Есть идея? Давай превратим её в <span class="contact__title-line">работающий продукт</span></h2>
+          <h2 class="section__title" id="contact-title">Есть идея? Давай превратим её в работающий продукт</h2>
           <p class="section__sub">Расскажите о своей задаче. Я помогу определить подходящее решение и оценить объём работы</p>
-
           <div class="messengers" aria-label="Мессенджеры">
-            <a class="messenger" href="https://t.me/madebyanar" data-social="telegram" target="_blank" rel="noopener">
-              <svg width="24" height="24" aria-hidden="true"><use href="#ic-tg"/></svg>
-              <span>Telegram</span>
-            </a>
-            <a class="messenger" href="https://max.ru/u/f9LHodD0cOIZoAbQhzXdZwnYCvfbZO1yMLaEd5uQrKlHWGlh69eEHZ3ENQE" data-social="max" target="_blank" rel="noopener">
-              <svg width="24" height="24" aria-hidden="true"><use href="#ic-max"/></svg>
-              <span>MAX</span>
-            </a>
+            <a class="messenger" href="https://t.me/madebyanar" data-social="telegram" target="_blank" rel="noopener"><svg width="24" height="24" aria-hidden="true"><use href="#ic-tg"/></svg><span>Telegram</span></a>
+            <a class="messenger" href="https://max.ru/u/f9LHodD0cOIZoAbQhzXdZwnYCvfbZO1yMLaEd5uQrKlHWGlh69eEHZ3ENQE" data-social="max" target="_blank" rel="noopener"><svg width="24" height="24" aria-hidden="true"><use href="#ic-max"/></svg><span>MAX</span></a>
           </div>
-          <a class="blog-link" href="https://www.instagram.com/madeby.anar?lqvp=MWV5bXhvMmJhaDg5bA==" data-social="instagram" target="_blank" rel="noopener">
-            <svg width="20" height="20" aria-hidden="true"><use href="#ic-ig"/></svg>
-            Блог в Instagram
-          </a>
-
-          <ul class="contact__facts">
-            <li>Отвечаю быстро, обычно в течение часа</li>
-            <li>Консультация и оценка задачи бесплатны</li>
-            <li>Работаю удалённо с клиентами из любого города</li>
-          </ul>
+          <a class="blog-link" href="https://www.instagram.com/madeby.anar?lqvp=MWV5bXhvMmJhaDg5bA==" data-social="instagram" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#ic-ig"/></svg>Блог в Instagram</a>
+          <ul class="contact__facts"><li>Отвечаю быстро, обычно в течение часа</li><li>Консультация и оценка задачи бесплатны</li><li>Работаю удалённо с клиентами из любого города</li></ul>
         </div>
-
         <form class="form reveal" id="leadForm" novalidate>
           <h3 class="form__title">Заявка на проект</h3>
           <p class="form__intro">Форма подготовит сообщение и откроет его в Telegram. Перед отправкой текст можно проверить и изменить.</p>
-          <div class="field">
-            <label for="f-name">Ваше имя <span class="field__required">обязательно</span></label>
-            <input type="text" id="f-name" name="name" placeholder="Например, Руслан" autocomplete="name" maxlength="80" required aria-describedby="nameError">
-            <span class="field__error" id="nameError"></span>
-          </div>
-          <div class="field">
-            <label for="f-messenger">Куда удобно написать?</label>
-            <select id="f-messenger" name="messenger">
-              <option value="Telegram" selected>Telegram</option>
-              <option value="MAX">MAX</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-task">Опишите задачу <span class="field__required">обязательно</span></label>
-            <textarea id="f-task" name="task" rows="5" placeholder="Например: нужен лендинг для стоматологии и бот, который записывает клиентов…" maxlength="2000" required aria-describedby="taskError"></textarea>
-            <span class="field__error" id="taskError"></span>
-          </div>
-          <div class="consent">
-            <input type="checkbox" id="f-consent" name="consent" required aria-describedby="consentError">
-            <label for="f-consent">Согласен с <a href="privacy.html">политикой конфиденциальности</a> и обработкой данных для ответа на заявку</label>
-          </div>
+          <div class="field"><label for="f-name">Ваше имя <span class="field__required">обязательно</span></label><input type="text" id="f-name" name="name" placeholder="Например, Руслан" autocomplete="name" maxlength="80" required aria-describedby="nameError"><span class="field__error" id="nameError"></span></div>
+          <div class="field"><label for="f-messenger">Куда удобно написать?</label><select id="f-messenger" name="messenger"><option value="Telegram" selected>Telegram</option><option value="MAX">MAX</option></select></div>
+          <div class="field"><label for="f-task">Опишите задачу <span class="field__required">обязательно</span></label><textarea id="f-task" name="task" rows="5" placeholder="Например: нужен лендинг для стоматологии и бот, который записывает клиентов…" maxlength="2000" required aria-describedby="taskError"></textarea><span class="field__error" id="taskError"></span></div>
+          <div class="consent"><input type="checkbox" id="f-consent" name="consent" required aria-describedby="consentError"><label for="f-consent">Согласен с <a href="privacy.html">политикой конфиденциальности</a> и обработкой данных для ответа на заявку</label></div>
           <span class="field__error consent__error" id="consentError"></span>
-          <button type="submit" class="btn btn--solid form__submit">
-            <svg class="btn__icon" width="20" height="20" aria-hidden="true"><use href="#ic-tg"/></svg>
-            <span class="btn__label">Открыть сообщение в Telegram</span>
-          </button>
+          <button type="submit" class="btn btn--solid form__submit"><svg class="btn__icon" width="20" height="20" aria-hidden="true"><use href="#ic-tg"/></svg><span class="btn__label">Открыть сообщение в Telegram</span></button>
           <div class="form__note" id="formStatus" role="status" aria-live="polite" aria-atomic="true"></div>
           <p class="form__hint">Данные используются только для ответа по вашей задаче.</p>
         </form>
@@ -463,32 +229,14 @@
     </section>
   </main>
 
-  <!-- ===== ПОДВАЛ ===== -->
   <footer class="footer">
     <div class="container footer__grid">
-      <a class="footer__brand" href="#top">
-        <span class="footer__name">madeby.mamedov</span>
-        <span class="footer__tag">digital solutions</span>
-      </a>
-      <nav class="footer__nav" aria-label="Навигация в подвале">
-        <a href="#services">Услуги</a>
-        <a href="#work">Примеры</a>
-        <a href="#portfolio">Портфолио</a>
-        <a href="#process">Процесс</a>
-        <a href="#faq">Вопросы</a>
-      </nav>
-      <div class="footer__contacts">
-        <a href="https://t.me/madebyanar" data-social="telegram" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://max.ru/u/f9LHodD0cOIZoAbQhzXdZwnYCvfbZO1yMLaEd5uQrKlHWGlh69eEHZ3ENQE" data-social="max" target="_blank" rel="noopener">MAX</a>
-        <a href="https://www.instagram.com/madeby.anar?lqvp=MWV5bXhvMmJhaDg5bA==" data-social="instagram" target="_blank" rel="noopener">Instagram</a>
-      </div>
+      <a class="footer__brand" href="#top"><span class="footer__name">madeby.mamedov</span><span class="footer__tag">digital solutions</span></a>
+      <nav class="footer__nav" aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#portfolio">Портфолио</a><a href="#work">Примеры</a><a href="#process">Процесс</a><a href="#faq">Вопросы</a></nav>
+      <div class="footer__contacts"><a href="https://t.me/madebyanar" data-social="telegram" target="_blank" rel="noopener">Telegram</a><a href="https://max.ru/u/f9LHodD0cOIZoAbQhzXdZwnYCvfbZO1yMLaEd5uQrKlHWGlh69eEHZ3ENQE" data-social="max" target="_blank" rel="noopener">MAX</a><a href="https://www.instagram.com/madeby.anar?lqvp=MWV5bXhvMmJhaDg5bA==" data-social="instagram" target="_blank" rel="noopener">Instagram</a></div>
     </div>
-    <div class="container footer__bottom">
-      <p>© 2026 madeby.mamedov</p>
-      <a href="privacy.html">Политика конфиденциальности</a>
-    </div>
+    <div class="container footer__bottom"><p>© 2026 madeby.mamedov</p><a href="privacy.html">Политика конфиденциальности</a></div>
   </footer>
-
   <script src="js/script.js"></script>
 </body>
 </html>

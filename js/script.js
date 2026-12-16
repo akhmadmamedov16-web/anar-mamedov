@@ -14,7 +14,7 @@ document.querySelectorAll('[data-social]').forEach((el) => {
 });
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const motionEase = 'cubic-bezier(0.16, 1, 0.3, 1)';
+const motionEase = 'cubic-bezier(0.2, 0.7, 0.2, 1)';
 
 /* Мобильное меню */
 const burger = document.getElementById('burger');
@@ -77,22 +77,21 @@ mobileMenu.addEventListener('change', () => setMenu(false));
 
 /* Появление блоков: исходное содержимое всегда видимо */
 if (!reducedMotion.matches) {
+  const heroTitle = document.querySelector('.hero__title');
   const heroPhoto = document.querySelector('.hero__photo');
   const heroContent = document.querySelector('.hero__content');
 
+  heroTitle.animate(
+    [{ opacity: 0, transform: 'scale(0.98)' }, { opacity: 1, transform: 'scale(1)' }],
+    { duration: 520, easing: motionEase, fill: 'both' }
+  );
   heroPhoto.animate(
-    [
-      { opacity: 0, clipPath: 'inset(0 0 18% 0)', transform: 'translateY(12px)' },
-      { opacity: 1, clipPath: 'inset(0 0 0 0)', transform: 'translateY(0)' },
-    ],
-    { duration: 650, easing: motionEase, fill: 'both' }
+    [{ opacity: 0, transform: 'scale(0.98)' }, { opacity: 1, transform: 'scale(1)' }],
+    { duration: 560, delay: 80, easing: motionEase, fill: 'both' }
   );
   heroContent.animate(
-    [
-      { opacity: 0, transform: 'translateY(16px)' },
-      { opacity: 1, transform: 'translateY(0)' },
-    ],
-    { duration: 600, delay: 100, easing: motionEase, fill: 'both' }
+    [{ opacity: 0, transform: 'scale(0.98)' }, { opacity: 1, transform: 'scale(1)' }],
+    { duration: 520, delay: 140, easing: motionEase, fill: 'both' }
   );
 }
 
@@ -105,8 +104,8 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
         if (!entry.isIntersecting) return;
         entry.target.animate(
           [
-            { opacity: 0, transform: 'translateY(14px)' },
-            { opacity: 1, transform: 'translateY(0)' },
+            { opacity: 0, transform: 'scale(0.98)' },
+            { opacity: 1, transform: 'scale(1)' },
           ],
           {
             duration: 480,
@@ -252,7 +251,7 @@ form.addEventListener('submit', (event) => {
 
   const messenger = document.getElementById('f-messenger').value;
   const text =
-    `Здравствуйте, Анар! Меня зовут ${nameField.value.trim()}.\n` +
+    `Здравствуйте! Меня зовут ${nameField.value.trim()}.\n` +
     `Задача: ${taskField.value.trim()}\n` +
     `Связь предпочитаю: ${messenger}`;
   const tgUrl = `${SOCIAL_LINKS.telegram}?text=${encodeURIComponent(text)}`;

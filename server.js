@@ -50,5 +50,5 @@ http.createServer((req, res) => {
     res.end(data);
   });
 }).listen(port, () => {
-  console.log(`Сайт Анара Мамедова: http://localhost:${port}`);
+  console.log(`Сайт madeby.mamedov: http://localhost:${port}`);
 });
