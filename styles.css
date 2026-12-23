@@ -191,9 +191,9 @@ dialog{overflow:auto}dialog img{min-width:850px}
 #track{transition:stroke-dasharray .45s}
 #dot{transition:cx .45s}
 .hero .intro p{text-wrap:pretty}
-.art{width:52%;right:-4.6%}
+.art{width:55.5%;right:-6.1%;top:48%}
 @media(max-width:700px){
-.art{width:min(84%,336px);right:auto;margin:6px auto}
+.art{width:min(100%,420px);right:auto;top:auto;margin:6px auto}
 .hero .actions{gap:8px 14px;font-size:clamp(13px,3.65vw,16px)}
 .hero .btn{padding-inline:12px}
 .hero .actions a{gap:4px}
@@ -210,3 +210,4 @@ dialog{overflow:auto}dialog img{min-width:850px}
 #menu.open a{min-height:44px}
 #route .flow #stage p{min-height:4.6em}
 @media(max-width:480px){#route .flow #stage p{min-height:6em}#topic button{display:flex;margin-left:0}}
+@media(min-width:701px) and (max-width:1040px){.art{right:-4.5%;width:54%}}

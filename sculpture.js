@@ -8,40 +8,36 @@ function draw(){
  const k=canvas.width/1000
  g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,1000,1000)
  g.save();g.translate(502,500)
- const t=time*.65
-
- // A shifting stack of anodised frames. Keep the camera still.
- const count=42,breath=S(t*.55),phase=.28*S(t*.62)
- g.rotate(-.59+tilt*.37);g.scale(.95,.95)
- for(let j=0;j<count;j++){
-  const f=j/(count-1),u=f-.5
-  const x=58*S(6*u+phase)+tilt*105*u
-  const y=-u*(536+breath*12)+13*S(7*u+phase)
-  const a=1.66*u+.32*S(5*u+.4*S(t*.7))+phase+tilt*.8+.34
-  const scale=.51+.06*C(6*u+phase)+offset*.12
-  const w=278+22*S(6*u+phase),h=208+22*C(u*5)
-  const ring=new Path2D()
-  ring.roundRect(-w,-h,w*2,h*2,88)
-  ring.roundRect(-w+56,-h+56,2*w-112,2*h-112,40)
-  const b=a+.23+.16*S(phase+4*f)
-  function metal(colors){
-   const dx=310*C(b),dy=-310*S(b)
-   const l=g.createLinearGradient(-dx,-dy,dx,dy)
-   colors.forEach((c,i)=>l.addColorStop(i/(colors.length-1),c))
-   return l
-  }
-  g.save();g.translate(x,y);g.scale(1,scale);g.rotate(a)
-  g.translate(10*S(a),10*C(a))
-  g.fillStyle=metal(['#102348','#27519d','#071638','#0b2460','#173d81','#071632','#173974'])
-  g.fill(ring,'evenodd');g.translate(-10*S(a),-10*C(a))
-  g.fillStyle=metal(['#819bc0','#dce8f2','#678dcc','#214987','#0f2a62','#1d439b','#406cd0','#aec7f1','#345b9f'])
-  g.fill(ring,'evenodd')
-  g.strokeStyle=metal(['#abc4ff','#eff5ff','#6c98ef','#507bd0','#91aef6','#eff4ff','#819ff2'])
-  g.lineWidth=2.1;g.stroke(ring)
-  g.restore()
+ const t=time, pieces=[],N=83
+ const pitch=.48+.34*S(t*.75)+offset*.55
+ const cp=C(pitch),sp=S(pitch),yaw=.32*S(t*.61)+tilt
+ const cy=C(yaw),sy=S(yaw)
+ const project=(x,y,z)=>{let u=x*cy+z*sy,v=z*cy-x*sy;return [u,y*cp-v*sp,y*sp+v*cp]}
+ const point=(a,f)=>{
+   const v=a+t*.57
+   const lat=(f/tau-.5)*PI
+   const m=lat+.24*S(3*v+4*lat+t*.2)*C(lat)
+   const r=(399+43*C(3*v+3*lat)+16*S(t+6*lat))*C(m)
+   return project(r*C(a),r*S(a),409*S(m))
  }
+  g.rotate(t*.34-.34);g.scale(1.04,1.04)
+  for(let j=0;j<N;j++){
+   const q=tau*(j+.5)/N
+   let p=point(0,q)
+   for(let i=0;i<80;i++){
+    let b=point(tau*(i+1)/80,q)
+    const d=.5+.5*C(q+2*tau*i/80+1.4*t)
+    const s=Math.min(1,Math.max(0,.08+.63*d**2+.18*C(tau*i/80+t)+p[2]*.00065))
+    pieces.push([p,b,s]);p=b
+   }
+  }
+  pieces.sort((a,b)=>a[0][2]-b[0][2])
+  g.lineCap='round'
+  for(let [a,b,s] of pieces){
+   g.strokeStyle='rgb('+Math.round(24+209*s*s)+','+Math.round(62+180*s)+','+Math.round(145+110*Math.sqrt(s))+')'
+   g.lineWidth=2.2+2*s;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()
+  }
  g.restore()
-
 }
 function frame(now){
  raf=0
@@ -61,6 +57,6 @@ canvas.onpointermove=e=>{pointer=e.offsetY/canvas.clientHeight-.5;aim=(e.offsetX
 canvas.onpointerleave=()=>aim=pointer=0
 document.addEventListener('visibilitychange',sync)
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas)
-new ResizeObserver(()=>{canvas.width=canvas.height=Math.min(1320,Math.ceil(canvas.clientWidth*Math.max(1.5,devicePixelRatio)));draw()}).observe(canvas)
+new ResizeObserver(()=>{canvas.width=canvas.height=Math.min(1180,Math.ceil(canvas.clientWidth*Math.max(1.5,devicePixelRatio)));draw()}).observe(canvas)
 draw();sync()
 })()
