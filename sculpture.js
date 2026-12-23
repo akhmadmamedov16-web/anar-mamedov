@@ -10,36 +10,38 @@ function draw(){
  g.save();g.translate(502,500)
  const t=time*.65
 
- // A stack of plates with varying aperture, twist, tilt and spacing.
- const N=60;g.scale(.9,.9)
- g.rotate(-.68+.15*S(.54*t)+tilt*.58)
- const h=.69+.11*C(.8*t)+offset*.16
- for(let i=0;i<N;i++){
- const f=i/(N-1),u=f-.5
- const w=253*(1+.078*C(f*tau-t*.77)+.037*S(t+f*8))
- const turn=u*1.68+.45*S(5*u-t*.8)+t*.17+.2+tilt
- const x=48*S(u*5+t*.61)+offset*42*u
- const y=-u*518*Math.sqrt(1-h*h)+20*S(t+u*6)
- g.save();g.translate(x,y);g.scale(1,h);g.rotate(turn)
- const p=new Path2D()
- const hole=.66+.07*S(t*.91+u*4)
- for(let r of [w,w*hole]){
- p.roundRect(-r,-r,r*2,r*2,r*(.32+.22*S(u*5-t*.66)))
+ // A shifting stack of anodised frames. Keep the camera still.
+ const count=42,breath=S(t*.55),phase=.28*S(t*.62)
+ g.rotate(-.59+tilt*.37);g.scale(.95,.95)
+ for(let j=0;j<count;j++){
+  const f=j/(count-1),u=f-.5
+  const x=58*S(6*u+phase)+tilt*105*u
+  const y=-u*(536+breath*12)+13*S(7*u+phase)
+  const a=1.66*u+.32*S(5*u+.4*S(t*.7))+phase+tilt*.8+.34
+  const scale=.51+.06*C(6*u+phase)+offset*.12
+  const w=278+22*S(6*u+phase),h=208+22*C(u*5)
+  const ring=new Path2D()
+  ring.roundRect(-w,-h,w*2,h*2,88)
+  ring.roundRect(-w+56,-h+56,2*w-112,2*h-112,40)
+  const b=a+.23+.16*S(phase+4*f)
+  function metal(colors){
+   const dx=310*C(b),dy=-310*S(b)
+   const l=g.createLinearGradient(-dx,-dy,dx,dy)
+   colors.forEach((c,i)=>l.addColorStop(i/(colors.length-1),c))
+   return l
+  }
+  g.save();g.translate(x,y);g.scale(1,scale);g.rotate(a)
+  g.translate(10*S(a),10*C(a))
+  g.fillStyle=metal(['#102348','#27519d','#071638','#0b2460','#173d81','#071632','#173974'])
+  g.fill(ring,'evenodd');g.translate(-10*S(a),-10*C(a))
+  g.fillStyle=metal(['#819bc0','#dce8f2','#678dcc','#214987','#0f2a62','#1d439b','#406cd0','#aec7f1','#345b9f'])
+  g.fill(ring,'evenodd')
+  g.strokeStyle=metal(['#abc4ff','#eff5ff','#6c98ef','#507bd0','#91aef6','#eff4ff','#819ff2'])
+  g.lineWidth=2.1;g.stroke(ring)
+  g.restore()
  }
- const b=turn+.72+.22*S(t+.7*f),dx=C(b)*w*1.27,dy=-S(b)*w*1.27
- function grad(colors){
- const a=g.createLinearGradient(-dx,-dy,dx,dy)
- colors.forEach((c,j)=>a.addColorStop(j/(colors.length-1),c));return a
- }
- g.globalAlpha=.56+.36*Math.pow(f,12)
- g.fillStyle=grad(['#8adfff','#326dd3','#092764','#185ee1','#508aff','#112977','#072455','#559dff','#bcf4ff'])
- g.fill(p,'evenodd')
- g.globalAlpha=.93
- g.strokeStyle=grad(['#d2faff','#7ddcff','#3672d3','#a7e5ff','#efffff','#539aff','#235ac5','#90e6ff','#efffff'])
- g.lineWidth=2.1+1.4*C(t+f*6)**4;g.stroke(p)
  g.restore()
- }
- g.restore()
+
 }
 function frame(now){
  raf=0
