@@ -66,9 +66,12 @@
       "use": "@vercel/static"
     }
   ],
-  "routes": [
+  "redirects": [
     {
-      "handle": "filesystem"
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "bymade-mamedov.vercel.app" }],
+      "destination": "https://madebymamedov.vercel.app/:path*",
+      "permanent": true
     }
   ]
 }
