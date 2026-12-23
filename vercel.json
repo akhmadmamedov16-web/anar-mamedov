@@ -1,17 +1,74 @@
 {
   "version": 2,
   "builds": [
-    { "src": "index.html", "use": "@vercel/static" },
-    { "src": "privacy.html", "use": "@vercel/static" },
-    { "src": "css/**", "use": "@vercel/static" },
-    { "src": "js/**", "use": "@vercel/static" },
-    { "src": "tweak-panel.js", "use": "@vercel/static" },
-    { "src": "assets/**", "use": "@vercel/static" },
-    { "src": "robots.txt", "use": "@vercel/static" },
-    { "src": "sitemap.xml", "use": "@vercel/static" }
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "privacy.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "signature.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "app.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "styles.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "signature.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "sculpture.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "robots.txt",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "sitemap.xml",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/anar-photo.webp",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/og-image.jpg",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/onest-cyrillic.woff2",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/onest-latin.woff2",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/Onest-LICENSE.txt",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "assets/scout.png",
+      "use": "@vercel/static"
+    }
   ],
   "routes": [
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/index.html" }
+    {
+      "handle": "filesystem"
+    }
   ]
 }
